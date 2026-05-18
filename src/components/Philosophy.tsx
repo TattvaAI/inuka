@@ -46,21 +46,31 @@ export default function Philosophy() {
               We are operators who became investors.
             </motion.h2>
             <motion.p
-              className="text-body-lg text-pearl max-w-[45ch] leading-relaxed"
+              className="text-body-lg text-pearl max-w-[45ch] leading-relaxed mb-6"
               initial={{ opacity: 0, y: 40 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             >
-              Between us, we&apos;ve founded five companies and achieved two liquid cash exits.
-              We understand the founder journey because we&apos;ve lived it.
+              Between us, we&apos;ve founded five companies and achieved two cash exits to private equity.
+              We understand the founder journey because we&apos;ve lived it — five times over.
+            </motion.p>
+            <motion.p
+              className="text-body text-pearl/70 max-w-[45ch] leading-relaxed"
+              initial={{ opacity: 0, y: 40 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 1, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            >
+              We believe teams and companies that bring product DNA to their challenges and rely on
+              product mechanics to build competitive advantage will outperform those that don&apos;t.
             </motion.p>
           </div>
 
           {/* Stats */}
           <div className="lg:col-span-5 flex flex-col justify-end gap-12">
             {[
+              { number: '$10M', label: 'Fund I — Fully Subscribed' },
               { number: '5', label: 'Companies Founded' },
-              { number: '2', label: 'Liquid Cash Exits' },
+              { number: '2', label: 'Cash Exits to PE' },
               { number: '11', label: 'Portfolio Companies' },
             ].map((stat, i) => (
               <motion.div

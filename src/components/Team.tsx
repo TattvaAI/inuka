@@ -6,14 +6,14 @@ import { useRef } from 'react'
 const team = [
   {
     name: 'Gautam Shewakramani',
-    role: 'Co-Founder & Managing Partner',
-    bio: 'Serial entrepreneur with multiple exits. Deep expertise in building and scaling technology companies in India.',
+    role: 'Co-Founder & General Partner',
+    bio: 'Founded AudioCompass in 2011, a consumer internet startup. Raised seed funding from Blume Ventures, built the business over 6 years, reached profitability — but shut it down when they weren\'t hitting venture scale. After that, was the first international hire at Quora and started the international team at Skillshare. Has been angel investing since 2011 and ran On Deck\'s accelerator fund in India before starting Inuka Capital with Raj.',
     linkedin: 'https://www.linkedin.com/in/gshewakr',
   },
   {
     name: 'Raj Sheth',
-    role: 'Co-Founder & Managing Partner',
-    bio: 'Veteran operator and investor. Extensive experience across early-stage Indian startups and institutional partnerships.',
+    role: 'Co-Founder & General Partner',
+    bio: '4x founder. First two companies were B2C — both failed. Company 3, Recruiterbox, became part of the first cohort of breakout SaaS companies from India. Bootstrapped to several million dollars in ARR, then sold to a private equity firm. Used the proceeds to acquire a flatlining company (Flydata), turned it around, and eventually sold to a direct competitor.',
     linkedin: 'https://www.linkedin.com/in/rajsheth81/',
   },
 ]

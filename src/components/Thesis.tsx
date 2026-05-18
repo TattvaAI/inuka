@@ -10,21 +10,27 @@ export default function Thesis() {
   const pillars = [
     {
       number: '01',
+      title: 'Product-Led Growth',
+      description:
+        'We focus on companies that rely on product DNA and product mechanics to build competitive advantage — teams that build, not just sell.',
+    },
+    {
+      number: '02',
       title: 'Digitization of India',
       description:
         'We believe companies enabling higher efficiency in India will create massive value for their stakeholders over the next decade.',
     },
     {
-      number: '02',
+      number: '03',
       title: 'Operator Advantage',
       description:
-        'Having built and exited companies ourselves, we help founders de-risk their business and navigate from 0 to 1.',
+        'Having built and exited companies ourselves, we help founders de-risk their business and navigate from 0 to 1 and beyond.',
     },
     {
-      number: '03',
+      number: '04',
       title: 'First Institutional Capital',
       description:
-        'We write $150K–$500K checks, usually in a company\'s first institutional round of fundraising at pre-seed and seed.',
+        'We write $150K–$500K checks, usually in a company\'s first institutional round. We build original conviction and have led financing rounds in many investments.',
     },
   ]
 
@@ -68,7 +74,7 @@ export default function Thesis() {
         </motion.h2>
 
         {/* Three pillars */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
           {pillars.map((pillar, i) => (
             <motion.div
               key={pillar.number}

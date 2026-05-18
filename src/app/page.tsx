@@ -8,6 +8,8 @@ import Thesis from '@/components/Thesis'
 import Portfolio from '@/components/Portfolio'
 import Advantage from '@/components/Advantage'
 import Team from '@/components/Team'
+import Blog from '@/components/Blog'
+import Resources from '@/components/Resources'
 import FAQ from '@/components/FAQ'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
@@ -24,6 +26,8 @@ export default function Home() {
       <Portfolio />
       <Advantage />
       <Team />
+      <Blog />
+      <Resources />
       <FAQ />
       <Contact />
       <Footer />

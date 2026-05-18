@@ -15,7 +15,7 @@ export default function Hero() {
   const scale = useTransform(scrollYProgress, [0, 0.6], [1, 0.95])
 
   const headlineWords = ['Investing', 'in', 'the', 'future', 'of', 'India']
-  const subtitle = 'Operator-led venture capital. $10M Fund I. Pre-seed and seed founders building in India.'
+  const subtitle = 'Operator-led venture capital. $10M Fund I. 17 portfolio companies. Pre-seed and seed founders building in India.'
 
   return (
     <section

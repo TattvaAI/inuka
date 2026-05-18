@@ -106,14 +106,33 @@ export default function Portfolio() {
         </div>
 
         {/* Footer note */}
-        <motion.p
-          className="text-label tracking-wide-editorial uppercase text-pearl mt-12 px-page-x"
+        <motion.div
+          className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mt-12 px-page-x"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 1, delay: 1.2 }}
         >
-          & 5 other early-stage companies
-        </motion.p>
+          <p className="text-label tracking-wide-editorial uppercase text-pearl">
+            & 11 other portfolio companies — 17 total investments
+          </p>
+          <a
+            href="https://inuka.notion.site/f6cf19676f4b47728e512053ad51ddd2"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-label tracking-wide-editorial uppercase text-gold hover:text-ivory transition-colors duration-500 flex items-center gap-2"
+          >
+            View full portfolio
+            <svg
+              className="w-3 h-3"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2}
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </a>
+        </motion.div>
       </div>
     </section>
   )

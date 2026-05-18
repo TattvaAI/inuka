@@ -71,7 +71,7 @@ export default function Philosophy() {
               { number: '$10M', label: 'Fund I — Fully Subscribed' },
               { number: '5', label: 'Companies Founded' },
               { number: '2', label: 'Cash Exits to PE' },
-              { number: '11', label: 'Portfolio Companies' },
+              { number: '17', label: 'Portfolio Companies' },
             ].map((stat, i) => (
               <motion.div
                 key={stat.label}

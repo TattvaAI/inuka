@@ -17,6 +17,7 @@ export default function Navigation() {
     { label: 'Thesis', href: '#thesis' },
     { label: 'Portfolio', href: '#portfolio' },
     { label: 'Team', href: '#team' },
+    { label: 'Blog', href: '#blog' },
     { label: 'Contact', href: '#contact' },
   ]
 

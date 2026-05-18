@@ -41,8 +41,10 @@ export default function Footer() {
             {[
               { label: 'Pitch', href: 'mailto:pitch@inuka.vc' },
               { label: 'Contact', href: 'mailto:hello@inuka.vc' },
-              { label: 'Twitter', href: '#' },
-              { label: 'LinkedIn', href: '#' },
+              { label: 'Blog', href: 'https://www.inuka.vc/Building-Luck-23cf6610ce8080f8aeebf5bff52fd84c' },
+              { label: 'Cap Table', href: 'https://docs.google.com/spreadsheets/d/1zHYWm8ZB5YjMg5eHn3vIr4IkXjEQRymiMdElR2TaJjE/edit?usp=sharing' },
+              { label: 'Twitter', href: 'https://x.com/gshewakr' },
+              { label: 'LinkedIn', href: 'https://www.linkedin.com/in/gshewakr' },
             ].map((link) => (
               <a
                 key={link.label}
